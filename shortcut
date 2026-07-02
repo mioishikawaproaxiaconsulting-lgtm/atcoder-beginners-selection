@@ -1,0 +1,29 @@
+// use std::io;
+
+// fn solve() ->  {
+    
+// }
+
+// fn main() {
+   
+// }
+
+
+
+// #[cfg(test)]
+// mod tests {
+//     use super::*;
+
+//      #[test]
+//     fn test_sample1() {
+//         //入力例1  →　出力
+//         assert_eq!(solve(), );
+//     }
+
+//     #[test]
+
+//     fn test_sample2() {
+//         //入力例2  →　出力　
+//         assert_eq!(solve(), );
+//     }
+// }

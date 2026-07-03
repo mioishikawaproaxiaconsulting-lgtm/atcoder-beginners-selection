@@ -21,9 +21,14 @@
 //     }
 
 //     #[test]
-
 //     fn test_sample2() {
 //         //入力例2  →　出力　
+//         assert_eq!(solve(), );
+//     }
+
+//     #[test]
+//     fn test_sample3() {
+//         //入力例3  →　出力　
 //         assert_eq!(solve(), );
 //     }
 // }

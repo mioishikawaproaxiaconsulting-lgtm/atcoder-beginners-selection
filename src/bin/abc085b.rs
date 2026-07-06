@@ -1,5 +1,4 @@
 // use std::io;
-
 fn solve(mut v: Vec<i32>) -> i32 {
     v.sort();
     let mut sheets: i32 = 1;
@@ -23,12 +22,26 @@ fn main() {
     let n: i32 = n_input.trim().parse().unwrap();
 
     let mut v: Vec<i32> = Vec::new();
-    for _i in 0..n {
+    // ここでfor文を回すために_iを使った
+    // for _i in 0..n {
+    //     let mut num_input = String::new();
+    //     io::stdin().read_line(&mut num_input).unwrap();
+    //     let num: i32 = num_input.trim().parse().unwrap();
+    //     v.push(num);
+    // }
+
+    // while文にすると
+    let mut count = 0;
+    while count < n {
         let mut num_input = String::new();
         io::stdin().read_line(&mut num_input).unwrap();
         let num: i32 = num_input.trim().parse().unwrap();
         v.push(num);
+        
+        count += 1;
     }
+
+    
 
     // println!("{:?}", v);
     let result: i32 = solve(v);
